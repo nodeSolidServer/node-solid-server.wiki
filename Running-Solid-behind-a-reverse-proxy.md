@@ -50,4 +50,4 @@ Then, you need to configure Solid such that it looks in the `X-SSL-Cert` header 
 The internal Solid server can run over HTTP or HTTPS.
 
 #### Security warning
-The internal Solid server should _not_ be publicly accessible. Otherwise, clients can present _any_ certificate through the chosen header, as there the [certificate validation phase of the SSL handshake](https://blog.cloudflare.com/introducing-tls-client-auth/#handshakeswithtlsclientauth) _cannot_ be performed through the header. As an additional security measure, you might want to give your header a custom name other than `X-SSL-Cert`.
+The internal Solid server should _not_ be publicly accessible. Otherwise, clients can present _any_ certificate through the chosen header, as the [certificate verification phase of the SSL handshake](https://blog.cloudflare.com/introducing-tls-client-auth/#handshakeswithtlsclientauth) _cannot_ be performed through the header. As an additional security measure, you might want to give your header a custom name other than `X-SSL-Cert`.
