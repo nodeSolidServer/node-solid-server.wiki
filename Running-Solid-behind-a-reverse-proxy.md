@@ -68,4 +68,5 @@ https://gist.github.com/melvincarvalho/17c2675978576ed37f83c88fbc0a9327
 ```
 
 see: https://github.com/linkeddata/gold/issues/88
+
 see: https://gitter.im/linkeddata/chat?at=5a54c72fb48e8c3566bba507
