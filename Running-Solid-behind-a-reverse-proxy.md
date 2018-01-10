@@ -4,13 +4,15 @@ If you want to run multiple services on a single port 443 of a machine, you will
 
 One of Solid's authentication mechanisms is WebID-TLS: the client [sends its client certificate during the TLS handshake](https://blog.cloudflare.com/introducing-tls-client-auth/#handshakeswithtlsclientauth). However, by default, this requires the client to set up a TLS connection directly with the Solid server: if the TLS handshake is performed by an intermediary, the Solid server cannot see the client certificate.
 
-### Solution A: Run Solid on a different port
+### Solution 1: Run Solid on a different port
 
 When running Solid on a different port than the reverse proxy, we can bypass that proxy.
 
 The drawbacks are uglier URLs (such as https://example.org:1234/), and possibly firewall problems (if only ports 80 and 443 are allowed).
 
-### Solution B: Have the reverse proxy forward the client certificate through an HTTP header
+### Solution 2: Have the reverse proxy forward the client certificate through an HTTP header
+
+#### 2.1 Nginx
 
 Second, you need to set up the reverse proxy such that it forwards the client certificate through an HTTP header of your choice. (We choose `X-SSL-Cert` here.) Here is an example configuration for NGINX:
 
