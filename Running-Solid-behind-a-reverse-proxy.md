@@ -63,7 +63,7 @@ https://gist.github.com/melvincarvalho/17c2675978576ed37f83c88fbc0a9327
 #### 2.3 Apache
 
 ```    
-    ProxyPass /ci http://localhost:8080/ci`
+    ProxyPass /ci http://localhost:8080/ci
     ProxyPassReverse /ci http://localhost:8080/ci
 ```
 
