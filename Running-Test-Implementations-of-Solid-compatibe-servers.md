@@ -7,7 +7,6 @@
 | https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | @timbl | NSS | OIDC |    |
 | https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho | NSS | OIDC |    |
 
-@@ put this in a table
 
 These pods have read-write access for the group of developers
 
