@@ -2,7 +2,7 @@
 | URI  | Owner |  server | server mode | Linked issue numbers |
 | ------------- | -------|---|---------|-------------|
 | https://kidehen3.solid.openlinksw.com:8443/public/  | @kidehen  | NSS | ?? |    |
-| https://solid.turnguard.com:8440/public/ | @turnguard_twitter | NSS | ?? |    |
+| https://solid.turnguard.com:8440/public/ | @turnguard_twitter | NSS | TLS |    |
 | https://drive.verborgh.org/public/RWWCrewQA/ | @RubenVerborgh | NSS | ?? |    |
 | https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | @timbl | NSS | OIDC |    |
 | https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho | NSS | OIDC |    |
