@@ -13,19 +13,19 @@
 These pods have read-write access for the group of developers
 
 Testing them involves
-- logging in with webid-tls
+- logging in with WebID-TLS
   * creating a meetulator
   *   creating a chat in the meetulator
   *   adding to the chat
 
-- logging in with OIDC
+- logging in with WebID-OIDC
   *   creating a meetulator
   *   creating a chat in the meetulator
   *   adding to the chat
 
-- logging in with webid-tls
+- logging in with WebID-TLS
   *   adding to the chat someone else made
 
-- logging in with OIDC
+- logging in with WebID-OIDC
   *   adding to the chat someone else made
 
