@@ -1,4 +1,4 @@
-Note: TLS mode is deprecated. Logging into a another server with an account on your TLS-mode server will **not** work.
+Note: TLS mode is deprecated. Logging in to a another server with an account on your TLS-mode server will **not** work.
 
 | URI  | Owner |  server | server mode | Linked issue numbers | Interop Test Status  |
 | ------------- | -------|---|---------|-------------|-------------|
