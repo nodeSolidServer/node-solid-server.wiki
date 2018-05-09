@@ -1,5 +1,5 @@
 
-| URI  | Owner |  server | server mode | Linked issue numbers | Interop Test Stauts  |
+| URI  | Owner |  server | server mode | Linked issue numbers | Interop Test Status  |
 | ------------- | -------|---|---------|-------------|-------------|
 | https://kidehen6.solid.openlinksw.com:8443/public/  | @kidehen  | NSS | TLS |    | Pass  |
 | https://kidehen7.solid.openlinksw.com:8444/public/  | @kidehen  | NSS | OIDC |    |   |
