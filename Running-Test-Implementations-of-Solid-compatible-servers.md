@@ -57,7 +57,7 @@ These pods have used the ACL described below to enable read-write access for the
 
 ## Testing involves...
 
-_**Note:** TLS mode is deprecated.  An account on your TLS-mode server will **not** work to log in to a another server._
+_**Note:** An account on your TLS-mode server will **not** work to log in to an OIDC server._
 
 - logging in with WebID-TLS
   * creating a meetulator
