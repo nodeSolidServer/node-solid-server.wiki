@@ -48,6 +48,7 @@ These pods have used the ACL described below to enable read-write access for the
         <https://kidehen7.solid.openlinksw.com:8444/profile/card#me> ,
         <http://id.myopenlink.net/DAV/home/smalinin/YouID/Sergey_Malinin_Fb/profile.ttl#identity> ,
         <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/software-agent.ttl#i> ,
+        <https://justin.janeirodigital.exchange/profile/card#me> , 
         <http://csarven.ca/#i> ;
     acl:accessTo       <./> ;
     acl:defaultForNew  <./> ;
