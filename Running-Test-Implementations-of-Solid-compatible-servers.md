@@ -1,13 +1,14 @@
-| URI  | Owner |  server | server mode | Linked issue numbers | Interop Test Status  |
-| ------------- | -------|---|---------|-------------|-------------|
-| https://kidehen6.solid.openlinksw.com:8443/public/  | @kidehen  | NSS | TLS |    | Pass  |
-| https://kidehen7.solid.openlinksw.com:8444/public/  | @kidehen  | NSS | OIDC |    |   |
-| https://solid.turnguard.com:8440/public/ | @turnguard_twitter | NSS | TLS |    | Pass  |
-| https://drive.verborgh.org/public/RWWCrewQA/ | @RubenVerborgh | NSS 4.0.8 | OIDC    | Pass  | 
-| https://ruben-just-works.solid.community/ | @RubenVerborgh | NSS 4.0.8 | OIDC |    |   | 
-| https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | @timbl | NSS | OIDC |    |   |
-| https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho | NSS 4.0.8 | OIDC |    |    |
-| https://justin.janeirodigital.exchange/RWWCrew/ | @justinwb | NSS 4.0.8 | OIDC |    |    |
+| URI  | Owner |  server | server mode | Linked issue numbers | Interop Test Status  | PodDescription
+| ------------- | -------|---|---------|-------------|-------------|-------------|
+| https://kidehen6.solid.openlinksw.com:8443/public/  | @kidehen  | NSS | TLS |    | Pass  |    |
+| https://kidehen7.solid.openlinksw.com:8444/public/  | @kidehen  | NSS | OIDC |    |   |    |
+| https://solid.turnguard.com:8440/public/ | @turnguard_twitter | NSS | TLS |    | Pass  | https://solid.turnguard.com:8440/public/pods#pod  |
+| https://solid.turnguard.com:8444/public/ | @turnguard_twitter | NSS | OIDC |    | ?  |https://solid.turnguard.com:8444/public/pods#pod |
+| https://drive.verborgh.org/public/RWWCrewQA/ | @RubenVerborgh | NSS 4.0.8 | OIDC    | Pass  |    | 
+| https://ruben-just-works.solid.community/ | @RubenVerborgh | NSS 4.0.8 | OIDC |    |   |     |
+| https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | @timbl | NSS | OIDC |    |   |    |
+| https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho | NSS 4.0.8 | OIDC |    |    |    |
+| https://justin.janeirodigital.exchange/RWWCrew/ | @justinwb | NSS 4.0.8 | OIDC |    |    |    |
 
 
 
