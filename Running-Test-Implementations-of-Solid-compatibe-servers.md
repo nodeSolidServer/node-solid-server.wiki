@@ -1,5 +1,3 @@
-Note: TLS mode is deprecated. Logging in to a another server with an account on your TLS-mode server will **not** work.
-
 | URI  | Owner |  server | server mode | Linked issue numbers | Interop Test Status  |
 | ------------- | -------|---|---------|-------------|-------------|
 | https://kidehen6.solid.openlinksw.com:8443/public/  | @kidehen  | NSS | TLS |    | Pass  |
@@ -11,63 +9,64 @@ Note: TLS mode is deprecated. Logging in to a another server with an account on 
 | https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho | NSS | OIDC |    |    |
 
 
-These pods have read-write access for the group of developers listed in the ACL described below (so requested WebID addition to participate in this interop effort:
+These pods have used the ACL described below to enable read-write access for the group of developers listed therein (so request addition of your WebID, to participate in this interop effort):
 ```
-@prefix acl: <http://www.w3.org/ns/auth/acl#>.
-@prefix foaf: <http://xmlns.com/foaf/0.1/>.
+@prefix acl: <http://www.w3.org/ns/auth/acl#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
 
 # The owner has all permissions
 <#owner>
-    a acl:Authorization;
-    acl:agent <../profile/card#me>;   # PUT YOUR OWN WEBID HERE
-    acl:accessTo <./>;
-    acl:defaultForNew <./>;
-    acl:mode acl:Read, acl:Write, acl:Control.
+    a                  acl:Authorization ;
+    acl:agent          <../profile/card#me> ;   # PUT YOUR OWN WEBID HERE
+    acl:accessTo       <./> ;
+    acl:defaultForNew  <./> ;
+    acl:mode           acl:Read , 
+                       acl:Write , 
+                       acl:Control .
 
 # The public has read permissions
 <#public>
-    a acl:Authorization;
-    acl:agentClass foaf:Agent;
-    acl:accessTo <./>;
-    acl:defaultForNew <./>;
-    acl:mode acl:Read.
+    a                  acl:Authorization ;
+    acl:agentClass     foaf:Agent ;
+    acl:accessTo       <./> ;
+    acl:defaultForNew  <./> ;
+    acl:mode           acl:Read .
 
 # The RWWCrew has read/write permissions
 <#RWWCrew>
-    a acl:Authorization;
+    a                  acl:Authorization;
     acl:agent
-        <https://ldp.turnguard.com/turnguard#me>,
-        <https://www.w3.org/People/Berners-Lee/card#i>,
-        <https://melvincarvalho.com/#me>,
-        <https://ruben.verborgh.org/profile/#me>,
-        <https://ruben-just-works.solid.community/profile/card#me>,
-        <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/kingsley.ttl#this>,
-        <https://kingsley.idehen.net/public_home/kidehen/profile.ttl#i>,
-        <https://kidehen5.solid.openlinksw.com:8444/profile/card#me>,
-        <https://kidehen6.solid.openlinksw.com:8443/profile/card#me>,
-        <https://kidehen7.solid.openlinksw.com:8444/profile/card#me>,
-        <http://id.myopenlink.net/DAV/home/smalinin/YouID/Sergey_Malinin_Fb/profile.ttl#identity>,
-        <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/software-agent.ttl#i>,
-        <http://csarven.ca/#i>;
-    acl:accessTo <./>;
-    acl:defaultForNew <./>;
-    acl:mode acl:Read, acl:Write.
+        <https://ldp.turnguard.com/turnguard#me> ,
+        <https://www.w3.org/People/Berners-Lee/card#i> ,
+        <https://melvincarvalho.com/#me> ,
+        <https://ruben.verborgh.org/profile/#me> ,
+        <https://ruben-just-works.solid.community/profile/card#me> ,
+        <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/kingsley.ttl#this> ,
+        <https://kingsley.idehen.net/public_home/kidehen/profile.ttl#i> ,
+        <https://kidehen5.solid.openlinksw.com:8444/profile/card#me> ,
+        <https://kidehen6.solid.openlinksw.com:8443/profile/card#me> ,
+        <https://kidehen7.solid.openlinksw.com:8444/profile/card#me> ,
+        <http://id.myopenlink.net/DAV/home/smalinin/YouID/Sergey_Malinin_Fb/profile.ttl#identity> ,
+        <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/software-agent.ttl#i> ,
+        <http://csarven.ca/#i> ;
+    acl:accessTo       <./> ;
+    acl:defaultForNew  <./> ;
+    acl:mode           acl:Read , 
+                       acl:Write .
 ```
 
-Testing them involves
+## Testing involves...
+
+_**Note:** TLS mode is deprecated.  An account on your TLS-mode server will **not** work to log in to a another server._
+
 - logging in with WebID-TLS
   * creating a meetulator
-  *   creating a chat in the meetulator
-  *   adding to the chat
+    * creating a chat in the meetulator
+    * adding to the chat you created
+  * adding to a chat someone else made
 
 - logging in with WebID-OIDC
-  *   creating a meetulator
-  *   creating a chat in the meetulator
-  *   adding to the chat
-
-- logging in with WebID-TLS
-  *   adding to the chat someone else made
-
-- logging in with WebID-OIDC
-  *   adding to the chat someone else made
-
+  * creating a meetulator
+    * creating a chat in the meetulator
+    * adding to the chat
+  * adding to a chat someone else made
