@@ -39,6 +39,7 @@ These pods have used the ACL described below to enable read-write access for the
         <https://ldp.turnguard.com/turnguard#me> ,
         <https://www.w3.org/People/Berners-Lee/card#i> ,
         <https://melvincarvalho.com/#me> ,
+        <https://melvin.solid.live/profile/card#me> ,
         <https://ruben.verborgh.org/profile/#me> ,
         <https://ruben-just-works.solid.community/profile/card#me> ,
         <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/kingsley.ttl#this> ,
