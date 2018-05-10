@@ -56,6 +56,11 @@ These pods have used the ACL described below to enable read-write access for the
                        acl:Write .
 ```
 
+For turtle files containing the above : 
+seeAlso : https://kidehen7.solid.openlinksw.com:8444/public/Notes/rww-crew-acl.ttl
+seeAlso : https://kidehen7.solid.openlinksw.com:8444/public/Notes/rww-crew-group.ttl
+
+
 ## Testing involves...
 
 _**Note:** An account on your TLS-mode server will **not** work to log in to an OIDC server._
