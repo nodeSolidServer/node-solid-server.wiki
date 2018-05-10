@@ -6,7 +6,7 @@
 | https://drive.verborgh.org/public/RWWCrewQA/ | @RubenVerborgh | NSS 4.0.8 | OIDC    | Pass  | 
 | https://ruben-just-works.solid.community/ | @RubenVerborgh | NSS 4.0.8 | OIDC |    |   | 
 | https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | @timbl | NSS | OIDC |    |   |
-| https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho 4.0.8 | NSS | OIDC |    |    |
+| https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho | NSS 4.0.8 | OIDC |    |    |
 
 
 These pods have used the ACL described below to enable read-write access for the group of developers listed therein (so request addition of your WebID, to participate in this interop effort):
