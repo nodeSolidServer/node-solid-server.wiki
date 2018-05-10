@@ -57,8 +57,8 @@ These pods have used the ACL described below to enable read-write access for the
 ```
 
 For turtle files containing the above : 
-seeAlso : https://kidehen7.solid.openlinksw.com:8444/public/Notes/rww-crew-acl.ttl
-seeAlso : https://kidehen7.solid.openlinksw.com:8444/public/Notes/rww-crew-group.ttl
+* acl : https://kidehen7.solid.openlinksw.com:8444/public/Notes/rww-crew-acl.ttl
+* foaf group : https://kidehen7.solid.openlinksw.com:8444/public/Notes/rww-crew-group.ttl
 
 
 ## Testing involves...
