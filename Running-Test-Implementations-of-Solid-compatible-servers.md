@@ -69,7 +69,7 @@ The ACL described below has been used to enable read-write access on the pods ab
 
 ## Testing involves...
 
-_**Note:** An account on a TLS-mode server will **not** work to log in to an OIDC-mode server._
+_**Note:** An account on a TLS-only-mode server will **not** enable log in for an OIDC-mode server._
 
 - logging in with WebID-TLS
   * creating a meetulator
