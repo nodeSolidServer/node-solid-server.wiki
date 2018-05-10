@@ -7,7 +7,7 @@
 | https://ruben-just-works.solid.community/ | @RubenVerborgh | NSS 4.0.8 | OIDC |    |   | 
 | https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | @timbl | NSS | OIDC |    |   |
 | https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho | NSS 4.0.8 | OIDC |    |    |
-| https://justin.janeirodigital.exchange/RWWCrew/ | @justinwb | NSS | OIDC |    |    |
+| https://justin.janeirodigital.exchange/RWWCrew/ | @justinwb | NSS 4.0.8 | OIDC |    |    |
 
 
 
