@@ -3,7 +3,6 @@
 | URI  | Owner |  server | server mode | Linked issue numbers | Interop Test Status  | PodDescription
 | ------------- | -------|---|---------|-------------|-------------|-------------|
 | https://kidehen7.solid.openlinksw.com:8444/public/  | @kidehen  | NSS | OIDC |    | Pass   |    |
-| https://solid.turnguard.com:8440/public/ | @turnguard_twitter | NSS 4.0.5 | TLS |    | Pass  | https://solid.turnguard.com:8440/public/pods#pod  |
 | https://solid.turnguard.com:8444/public/ | @turnguard_twitter | NSS 4.0.5 | OIDC |    | ?  | https://solid.turnguard.com:8444/public/pods#pod |
 | https://drive.verborgh.org/public/RWWCrewQA/ | @RubenVerborgh | NSS 4.0.8 | OIDC    | Pass  |    | 
 | https://ruben-just-works.solid.community/ | @RubenVerborgh | NSS 4.0.8 | OIDC |    |   |     |
