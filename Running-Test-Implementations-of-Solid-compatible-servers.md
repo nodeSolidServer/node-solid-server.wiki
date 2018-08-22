@@ -1,14 +1,14 @@
 ## Instances for Testing
 
-| URI  | Owner |  server | server mode | Linked issue numbers | Interop Test Status  | PodDescription
-| ------------- | -------|---|---------|-------------|-------------|-------------|
-| https://kidehen7.solid.openlinksw.com:8444/public/  | @kidehen  | NSS | OIDC |    | Pass   |    |
-| https://solid.turnguard.com:8444/public/ | @turnguard_twitter | NSS 4.0.5 | OIDC |    | ?  | https://solid.turnguard.com:8444/public/pods#pod |
-| https://drive.verborgh.org/public/RWWCrewQA/ | @RubenVerborgh | NSS 4.0.8 | OIDC    | Pass  |    | 
-| https://ruben-just-works.solid.community/ | @RubenVerborgh | NSS 4.0.8 | OIDC |    |   |     |
-| https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | @timbl | NSS | OIDC |    |   |    |
-| https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho | NSS 4.0.14 | OIDC |    |    |    |
-| https://justin.janeirodigital.exchange/RWWCrew/ | @justinwb | NSS 4.0.8 | OIDC |    |    |    |
+| URI  | Owner |  Server | Server Mode | Authentication Protocols | Linked Issue Numbers | Interop Test Status  | Pod Description
+| ------------- | -------|---|---------|-------------|-------------|-------------|-------------|
+| https://kidehen7.solid.openlinksw.com:8444/public/  | @kidehen  | OpenLink Solid Server | OIDC | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation |    | Pass   |    |
+| https://solid.turnguard.com:8444/public/ | @turnguard_twitter | NSS 4.0.5 | OIDC | ?  |    | ?  | https://solid.turnguard.com:8444/public/pods#pod |
+| https://drive.verborgh.org/public/RWWCrewQA/ | @RubenVerborgh | NSS 4.0.8 | OIDC | ?  |    | Pass  |    | 
+| https://ruben-just-works.solid.community/ | @RubenVerborgh | NSS 4.0.8 | OIDC | ?  |    |    |     |
+| https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | @timbl | NSS | OIDC | ?  |    |    |    |
+| https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho | NSS 4.0.14 | OIDC | ?  |    |    |    |
+| https://justin.janeirodigital.exchange/RWWCrew/ | @justinwb | NSS 4.0.8 | OIDC | ?  |    |    |    |
 
 ## ACL details
 
