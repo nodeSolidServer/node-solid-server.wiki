@@ -1,15 +1,15 @@
 ## Instances for Testing
 
-| URI  | Owner |  Server | Server Mode | Authentication Protocols | Linked Issue Numbers | Interop Test Status  | Pod Description
-| ------------- | -------|---|---------|-------------|-------------|-------------|-------------|
-| https://kidehen2.solid.openlinksw.com:8444/public/  | @kidehen  | OpenLink Solid Server 4.0.15.x | OIDC | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | [oidc-auth-manager Issue 20](https://github.com/solid/oidc-auth-manager/issues/20), [solid-auth-client PR 46](https://github.com/solid/solid-auth-client/pull/46), [oidc-op PR 7](https://github.com/solid/oidc-op/pull/7)   | Pass   |    |
-| https://kidehen7.solid.openlinksw.com:8444/public/  | @kidehen  | OpenLink Solid Server 4.0.15.x | OIDC | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | [oidc-auth-manager Issue 20](https://github.com/solid/oidc-auth-manager/issues/20), [solid-auth-client PR 46](https://github.com/solid/solid-auth-client/pull/46), [oidc-op PR 7](https://github.com/solid/oidc-op/pull/7)   | Pass   |    |
-| https://melvin.solid.live/public/RWWCrew/ | @melvincarvalho | NSS 4.0.14 | OIDC | ?  |    |    |    |
-| https://drive.verborgh.org/public/RWWCrewQA/ | @RubenVerborgh | NSS 4.0.8 | OIDC | ?  |    | Pass  |    | 
-| https://ruben-just-works.solid.community/ | @RubenVerborgh | NSS 4.0.8 | OIDC | ?  |    |    |     |
-| https://justin.janeirodigital.exchange/RWWCrew/ | @justinwb | NSS 4.0.8 | OIDC | ?  |    |    |    |
-| https://solid.turnguard.com:8444/public/ | @turnguard_twitter | NSS 4.0.5 | OIDC | ?  |    | ?  | https://solid.turnguard.com:8444/public/pods#pod |
-| https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | @timbl | NSS | OIDC | ?  |    |    |    |
+| URI | Server | Owner | Server Mode | Authentication Protocols | Linked Issue Numbers | Interop Test Status  | WebACL  |  Pod Description |
+| ------------- | -------|---|---------|-------------|-------------|-------------|-------------|-----|
+| https://kidehen2.solid.openlinksw.com:8444/public/  | OpenLink Solid Server 4.0.15.x |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | [oidc-auth-manager Issue 20](https://github.com/solid/oidc-auth-manager/issues/20), [solid-auth-client PR 46](https://github.com/solid/solid-auth-client/pull/46), [oidc-op PR 7](https://github.com/solid/oidc-op/pull/7)   |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
+| https://kidehen7.solid.openlinksw.com:8444/public/  | OpenLink Solid Server 4.0.15.x  |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | [oidc-auth-manager Issue 20](https://github.com/solid/oidc-auth-manager/issues/20), [solid-auth-client PR 46](https://github.com/solid/solid-auth-client/pull/46), [oidc-op PR 7](https://github.com/solid/oidc-op/pull/7)   |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
+| https://melvin.solid.live/public/RWWCrew/ | NSS 4.0.14  |  @melvincarvalho  |  OIDC  |  ?  |    |    |    |    |
+| https://drive.verborgh.org/public/RWWCrewQA/ | NSS 4.0.8 | @RubenVerborgh |  OIDC  |  ?  |    |  Pass  |    |     |
+| https://ruben-just-works.solid.community/ | NSS 4.0.8 | @RubenVerborgh |  OIDC  |  ?  |    |    |     |    |
+| https://justin.janeirodigital.exchange/RWWCrew/ | NSS 4.0.8 | @justinwb |  OIDC  |  ?  |    |    |    |    |
+| https://solid.turnguard.com:8444/public/ | NSS 4.0.5 | @turnguard_twitter |  OIDC  |  ?  |    |  ?  | https://solid.turnguard.com:8444/public/pods#pod |    |
+| https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | NSS | @timbl |  OIDC  |  ?  |    |    |    |    |
 
 ## ACL details
 
