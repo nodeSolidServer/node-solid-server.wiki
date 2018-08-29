@@ -17,6 +17,8 @@
 The ACL described below has been used to enable read-write access on the pods above for the group of developers (the `#RWWCrew`) listed in the ACL. You can request addition of your WebID, to participate in this interop effort.
 
 ``` turtle
+## RWWCrew ACL as of 2018-08-29
+
 @prefix                :  <#> .
 @prefix             acl:  <http://www.w3.org/ns/auth/acl#> .
 @prefix            cmsb:  <http://ods-qa.openlinksw.com:8896/DAV/home/nobody/cmsb_handcrafted_webid_170223.ttl#> .
