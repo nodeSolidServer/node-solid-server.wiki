@@ -2,6 +2,7 @@
 
 | URI | Server | Owner | Server Mode | Authentication Protocols | Linked Issue Numbers | Interop Test Status  | WebACL  |  Pod Description |
 | ------------- | -------|---|---------|-------------|-------------|-------------|-------------|-----|
+| https://kidehen3.solid.openlinksw.com:8444/public/  | OpenLink Solid Server 4.0.15.x |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | [oidc-auth-manager Issue 20](https://github.com/solid/oidc-auth-manager/issues/20), [solid-auth-client PR 46](https://github.com/solid/solid-auth-client/pull/46), [oidc-op PR 7](https://github.com/solid/oidc-op/pull/7)   |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
 | https://kidehen2.solid.openlinksw.com:8444/public/  | OpenLink Solid Server 4.0.15.x |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | [oidc-auth-manager Issue 20](https://github.com/solid/oidc-auth-manager/issues/20), [solid-auth-client PR 46](https://github.com/solid/solid-auth-client/pull/46), [oidc-op PR 7](https://github.com/solid/oidc-op/pull/7)   |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
 | https://kidehen7.solid.openlinksw.com:8444/public/  | OpenLink Solid Server 4.0.15.x  |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | [oidc-auth-manager Issue 20](https://github.com/solid/oidc-auth-manager/issues/20), [solid-auth-client PR 46](https://github.com/solid/solid-auth-client/pull/46), [oidc-op PR 7](https://github.com/solid/oidc-op/pull/7)   |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
 | https://melvin.solid.live/public/RWWCrew/ | NSS 4.0.14  |  @melvincarvalho  |  OIDC  |  ?  |    |    |    |    |
@@ -16,8 +17,24 @@
 The ACL described below has been used to enable read-write access on the pods above for the group of developers (the `#RWWCrew`) listed in the ACL. You can request addition of your WebID, to participate in this interop effort.
 
 ``` turtle
-@prefix   acl:  <http://www.w3.org/ns/auth/acl#> .
-@prefix  foaf:  <http://xmlns.com/foaf/0.1/> .
+@prefix                :  <#> .
+@prefix             acl:  <http://www.w3.org/ns/auth/acl#> .
+@prefix            cmsb:  <http://ods-qa.openlinksw.com:8896/DAV/home/nobody/cmsb_handcrafted_webid_170223.ttl#> .
+@prefix         csarven:  <http://csarven.ca/#> .
+@prefix            foaf:  <http://xmlns.com/foaf/0.1/> .
+@prefix         kidehen:  <https://kingsley.idehen.net/public_home/kidehen/profile.ttl#> .
+@prefix   kidehen-solid:  <https://kidehen.solid.openlinksw.com:8444/profile/card#> .
+@prefix  kidehen2-solid:  <https://kidehen2.openlinksw.com:8444/profile/card#> .
+@prefix  kidehen5-solid:  <https://kidehen5.solid.openlinksw.com:8444/profile/card#> .
+@prefix  kidehen7-solid:  <https://kidehen7.solid.openlinksw.com:8444/profile/card#> .
+@prefix          kjetil:  <https://solid.kjernsmo.net/profile/card#> .  
+@prefix          melvin:  <https://melvincarvalho.com/#> .
+@prefix           ruben:  <https://ruben.verborgh.org/profile/#> .
+@prefix     ruben-solid:  <https://ruben-just-works.solid.community/profile/card#> .
+@prefix        smalinin:  <http://id.myopenlink.net/DAV/home/smalinin/YouID/Sergey_Malinin_Fb/profile.ttl#> .
+@prefix  software-agent:  <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/software-agent.ttl#> .
+@prefix           timbl:  <https://www.w3.org/People/Berners-Lee/card#> .
+@prefix       turnguard:  <https://ldp.turnguard.com/turnguard#> .
 
 # The owner has all permissions
 <#owner>
@@ -40,22 +57,21 @@ The ACL described below has been used to enable read-write access on the pods ab
 # The RWWCrew has read/write permissions
 <#RWWCrew>
     a                  acl:Authorization;
-    acl:agent          <https://ldp.turnguard.com/turnguard#me> ,
-                       <https://www.w3.org/People/Berners-Lee/card#i> ,
-                       <https://melvincarvalho.com/#me> ,
-                       <https://melvin.solid.live/profile/card#me> ,
-                       <https://ruben.verborgh.org/profile/#me> ,
-                       <https://ruben-just-works.solid.community/profile/card#me> ,
-                       <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/kingsley.ttl#this> ,
-                       <https://kingsley.idehen.net/public_home/kidehen/profile.ttl#i> ,
-                       <https://kidehen5.solid.openlinksw.com:8444/profile/card#me> ,
-                       <https://kidehen6.solid.openlinksw.com:8443/profile/card#me> ,
-                       <https://kidehen7.solid.openlinksw.com:8444/profile/card#me> ,
-                       <https://kidehen8.solid.openlinksw.com:8444/profile/card#me>,
-                       <http://id.myopenlink.net/DAV/home/smalinin/YouID/Sergey_Malinin_Fb/profile.ttl#identity> ,
-                       <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/software-agent.ttl#i> ,
-                       <https://justin.janeirodigital.exchange/profile/card#me> , 
-                       <http://csarven.ca/#i> ;
+    acl:agent          cmsb:identity , 
+                       csarven:i , 
+                       kidehen:i , 
+                       kidehen-solid:me , 
+                       kidehen2-solid:me , 
+                       kidehen5-solid:me ,
+                       kidehen7-solid:me , 
+                       kjetil:me ,
+                       melvin:me , 
+                       ruben:me , 
+                       ruben-solid:me ,
+                       smalinin:identity , 
+                       software-agent:i  , 
+                       timbl:i , 
+                       turnguard:me ;
     acl:accessTo       <./> ;
     acl:defaultForNew  <./> ;
     acl:mode           acl:Read , 
@@ -63,8 +79,8 @@ The ACL described below has been used to enable read-write access on the pods ab
 ```
 
 ### Turtle files containing the above 
-* [acl](https://kidehen7.solid.openlinksw.com:8444/public/Notes/rww-crew-acl.ttl)
-* [foaf group](https://kidehen7.solid.openlinksw.com:8444/public/Notes/rww-crew-group.ttl)
+* [acl](https://kidehen2.solid.openlinksw.com:8444/public/Notes/rww-crew-acl.ttl)
+* [foaf group](https://kidehen2.solid.openlinksw.com:8444/public/Notes/rww-crew-group.ttl)
 
 
 ## Testing involves...
