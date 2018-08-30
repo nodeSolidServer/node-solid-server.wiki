@@ -17,7 +17,7 @@
 The ACL described below has been used to enable read-write access on the pods above for the group of developers (the `#RWWCrew`) listed in the ACL. You can request addition of your WebID, to participate in this interop effort.
 
 ``` turtle
-## RWWCrew ACL as of 2018-08-29
+## RWWCrew ACL as of 2018-08-30
 
 @prefix                :  <#> .
 @prefix             acl:  <http://www.w3.org/ns/auth/acl#> .
@@ -35,6 +35,7 @@ The ACL described below has been used to enable read-write access on the pods ab
 @prefix     ruben-solid:  <https://ruben-just-works.solid.community/profile/card#> .
 @prefix        smalinin:  <http://id.myopenlink.net/DAV/home/smalinin/YouID/Sergey_Malinin_Fb/profile.ttl#> .
 @prefix  software-agent:  <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/software-agent.ttl#> .
+@prefix         tallted:  <https://tallted.solid.openlinksw.com:8444/profile/card#>
 @prefix           timbl:  <https://www.w3.org/People/Berners-Lee/card#> .
 @prefix       turnguard:  <https://ldp.turnguard.com/turnguard#> .
 
@@ -71,7 +72,8 @@ The ACL described below has been used to enable read-write access on the pods ab
                        ruben:me , 
                        ruben-solid:me ,
                        smalinin:identity , 
-                       software-agent:i  , 
+                       software-agent:i , 
+                       tallted:me ,
                        timbl:i , 
                        turnguard:me ;
     acl:accessTo       <./> ;
