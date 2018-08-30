@@ -26,7 +26,7 @@ The ACL described below has been used to enable read-write access on the pods ab
 @prefix            foaf:  <http://xmlns.com/foaf/0.1/> .
 @prefix         kidehen:  <https://kingsley.idehen.net/public_home/kidehen/profile.ttl#> .
 @prefix   kidehen-solid:  <https://kidehen.solid.openlinksw.com:8444/profile/card#> .
-@prefix  kidehen2-solid:  <https://kidehen2.openlinksw.com:8444/profile/card#> .
+@prefix  kidehen2-solid:  <https://kidehen2.solid.openlinksw.com:8444/profile/card#> .
 @prefix  kidehen5-solid:  <https://kidehen5.solid.openlinksw.com:8444/profile/card#> .
 @prefix  kidehen7-solid:  <https://kidehen7.solid.openlinksw.com:8444/profile/card#> .
 @prefix          kjetil:  <https://solid.kjernsmo.net/profile/card#> .  
