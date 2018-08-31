@@ -87,18 +87,46 @@ The ACL described below has been used to enable read-write access on the pods ab
 * [foaf group](https://kidehen2.solid.openlinksw.com:8444/public/Notes/rww-crew-group.ttl)
 
 
-## Testing involves...
+## Testing 
 
 _**Note:** An account on a TLS-only-mode server will **not** enable log in for an OIDC-mode server._
 
-- logging in with WebID-TLS
-  * creating a meetulator
-    * creating a chat in the meetulator
-    * adding to the chat you created
-  * adding to a chat someone else made
+### Log in with WebID-TLS
+1. create a meetulator 
+   1. click to your Public Folder
+   2. click the PLUS icon at lower-left
+   3. click the "Meeting" icon [4 arrows pointing inward to group of people]
+   4. name the meeting
+   5. click the meeting's disclosure triangle
+   6. name the meeting again, and add location, start-date, end-date, and comment
+2. create a chat in the meetulator 
+   1. click the PLUS-in-circle icon within the meeting, at almost-lower-left
+   2. click the "Chat" icon [cartoon speech balloon]
+3. add to the chat you created 
+   1. click to the new chat tab
+   2. type a message in the chat text entry box
+   3. click "send" button
+4. add to a chat someone else made 
+   1. click to the other chat tab
+   2. type a message in the chat text entry box
+   3. click "send" button
 
-- logging in with WebID-OIDC
-  * creating a meetulator
-    * creating a chat in the meetulator
-    * adding to the chat
-  * adding to a chat someone else made
+### Log in with WebID-OIDC
+1. create a meetulator 
+   1. click to your Public Folder
+   2. click the PLUS icon at lower-left
+   3. click the "Meeting" icon [4 arrows pointing inward to group of people]
+   4. name the meeting
+   5. click the meeting's disclosure triangle
+   6. name the meeting again, and add location, start-date, end-date, and comment
+2. create a chat in the meetulator 
+   1. click the PLUS-in-circle icon within the meeting, at almost-lower-left
+   2. click the "Chat" icon [cartoon speech balloon]
+3. add to the chat 
+   1. click to the new chat tab
+   2. type a message in the chat text entry box
+   3. click "send" button
+4. add to a chat someone else made 
+   1. click to the other chat tab
+   2. type a message in the chat text entry box
+   3. click "send" button
