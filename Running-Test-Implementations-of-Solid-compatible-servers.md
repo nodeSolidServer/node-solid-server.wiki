@@ -94,14 +94,14 @@ _**Note:** An account on a TLS-only-mode server will **not** enable log in for a
 ### Log in with WebID-TLS
 1. create a meetulator 
    1. click to your Public Folder
-   2. click the PLUS icon at lower-left
-   3. click the "Meeting" icon [4 arrows pointing inward to group of people]
+   2. click the PLUS icon at lower-left <a href="https://solid.github.io/solid-ui/src/icons/noun_34653_green.svg"><img src="https://solid.github.io/solid-ui/src/icons/noun_34653_green.svg" alt="big green plus" height="48" width="48" ></a>
+   3. click the "Meeting" icon <a href="https://solid.github.io/solid-ui/src/icons/noun_66617.svg"><img src="https://solid.github.io/solid-ui/src/icons/noun_66617.svg" alt="4 arrows pointing inward to group of people" height="48" width="48" ></a>
    4. name the meeting
    5. click the meeting's disclosure triangle
    6. name the meeting again, and add location, start-date, end-date, and comment
 2. create a chat in the meetulator 
-   1. click the PLUS-in-circle icon within the meeting, at almost-lower-left
-   2. click the "Chat" icon [cartoon speech balloon]
+   1. click the PLUS-in-circle icon within the meeting, at almost-lower-left <a href="https://solid.github.io/solid-ui/src/icons/noun_19460_green.svg"><img src="https://solid.github.io/solid-ui/src/icons/noun_19460_green.svg" alt="white plus in green circle" height="48" width="48" ></a>
+   2. click the "Chat" icon <a href="https://solid.github.io/solid-ui/src/icons/noun_346319.svg"><img src="https://solid.github.io/solid-ui/src/icons/noun_346319.svg" alt="cartoon speech balloon" height="48" width="48" ></a>
 3. add to the chat you created 
    1. click to the new chat tab
    2. type a message in the chat text entry box
@@ -114,14 +114,14 @@ _**Note:** An account on a TLS-only-mode server will **not** enable log in for a
 ### Log in with WebID-OIDC
 1. create a meetulator 
    1. click to your Public Folder
-   2. click the PLUS icon at lower-left
-   3. click the "Meeting" icon [4 arrows pointing inward to group of people]
+   2. click the PLUS icon at lower-left <a href="https://solid.github.io/solid-ui/src/icons/noun_34653_green.svg"><img src="https://solid.github.io/solid-ui/src/icons/noun_34653_green.svg" alt="big green plus" height="48" width="48" ></a>
+   3. click the "Meeting" icon <a href="https://solid.github.io/solid-ui/src/icons/noun_66617.svg"><img src="https://solid.github.io/solid-ui/src/icons/noun_66617.svg" alt="4 arrows pointing inward to group of people"  height="48" width="48" ></a>
    4. name the meeting
    5. click the meeting's disclosure triangle
    6. name the meeting again, and add location, start-date, end-date, and comment
 2. create a chat in the meetulator 
-   1. click the PLUS-in-circle icon within the meeting, at almost-lower-left
-   2. click the "Chat" icon [cartoon speech balloon]
+   1. click the PLUS-in-circle icon within the meeting, at almost-lower-left <a href="https://solid.github.io/solid-ui/src/icons/noun_19460_green.svg"><img src="https://solid.github.io/solid-ui/src/icons/noun_19460_green.svg" alt="white plus in green circle" height="48" width="48" ></a>
+   2. click the "Chat" icon <a href="https://solid.github.io/solid-ui/src/icons/noun_346319.svg"><img src="https://solid.github.io/solid-ui/src/icons/noun_346319.svg" alt="cartoon speech balloon" height="48" width="48" ></a>
 3. add to the chat 
    1. click to the new chat tab
    2. type a message in the chat text entry box
