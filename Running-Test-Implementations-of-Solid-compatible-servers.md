@@ -14,30 +14,16 @@
 
 ## ACL details
 
-The ACL described below has been used to enable read-write access on the pods above for the group of developers (the `#RWWCrew`) listed in the ACL. You can request addition of your WebID, to participate in this interop effort.
+The ACL details below have been used to enable read-write access on the PODs above for the group of developers (the `#RWWCrew`) listed below. You can request addition of your WebID, to participate in this interop effort.
+
+_**Note:**  `#RWWCrew` membership updates and other changes to the ACL will not propagate automatically unless the POD owner has specifically set their POD up to reference the files on kidehen3.solid.openlinksw.com which are currently being treated as canonical, so will not be immediately active on all PODs._
+
+### Basic ACL
 
 ``` turtle
-## RWWCrew ACL as of 2018-08-30
-
 @prefix                :  <#> .
 @prefix             acl:  <http://www.w3.org/ns/auth/acl#> .
-@prefix            cmsb:  <http://ods-qa.openlinksw.com:8896/DAV/home/nobody/cmsb_handcrafted_webid_170223.ttl#> .
-@prefix         csarven:  <http://csarven.ca/#> .
 @prefix            foaf:  <http://xmlns.com/foaf/0.1/> .
-@prefix         kidehen:  <https://kingsley.idehen.net/public_home/kidehen/profile.ttl#> .
-@prefix   kidehen-solid:  <https://kidehen.solid.openlinksw.com:8444/profile/card#> .
-@prefix  kidehen2-solid:  <https://kidehen2.solid.openlinksw.com:8444/profile/card#> .
-@prefix  kidehen5-solid:  <https://kidehen5.solid.openlinksw.com:8444/profile/card#> .
-@prefix  kidehen7-solid:  <https://kidehen7.solid.openlinksw.com:8444/profile/card#> .
-@prefix          kjetil:  <https://solid.kjernsmo.net/profile/card#> .  
-@prefix          melvin:  <https://melvincarvalho.com/#> .
-@prefix           ruben:  <https://ruben.verborgh.org/profile/#> .
-@prefix     ruben-solid:  <https://ruben-just-works.solid.community/profile/card#> .
-@prefix        smalinin:  <http://id.myopenlink.net/DAV/home/smalinin/YouID/Sergey_Malinin_Fb/profile.ttl#> .
-@prefix  software-agent:  <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/software-agent.ttl#> .
-@prefix         tallted:  <https://tallted.solid.openlinksw.com:8444/profile/card#>
-@prefix           timbl:  <https://www.w3.org/People/Berners-Lee/card#> .
-@prefix       turnguard:  <https://ldp.turnguard.com/turnguard#> .
 
 # The owner has all permissions
 <#owner>
@@ -56,36 +42,107 @@ The ACL described below has been used to enable read-write access on the pods ab
     acl:accessTo       <./> ;
     acl:defaultForNew  <./> ;
     acl:mode           acl:Read .
+```
 
-# The RWWCrew has read/write permissions
-<#RWWCrew>
-    a                  acl:Authorization;
-    acl:agent          cmsb:identity , 
-                       csarven:i , 
-                       kidehen:i , 
-                       kidehen-solid:me , 
-                       kidehen2-solid:me , 
-                       kidehen5-solid:me ,
-                       kidehen7-solid:me , 
-                       kjetil:me ,
-                       melvin:me , 
-                       ruben:me , 
-                       ruben-solid:me ,
-                       smalinin:identity , 
-                       software-agent:i , 
-                       tallted:me ,
-                       timbl:i , 
-                       turnguard:me ;
+### ACL segment for RWWCrew
+
+Adding this to the basic ACL above will grant Write permissions to the RWWCrew (as detailed below).
+
+```turtle
+@prefix  rww-group-list:  <https://kidehen3.solid.openlinksw.com:8444/public/rww-crew-group.ttl#> .
+
+<#group>
+    a                  acl:Authorization ;
+    acl:agentGroup     rww-group-list:RWWCrew ;
     acl:accessTo       <./> ;
     acl:defaultForNew  <./> ;
     acl:mode           acl:Read , 
                        acl:Write .
 ```
 
-### Turtle files containing the above 
-* [acl](https://kidehen2.solid.openlinksw.com:8444/public/Notes/rww-crew-acl.ttl)
-* [foaf group](https://kidehen2.solid.openlinksw.com:8444/public/Notes/rww-crew-group.ttl)
+### RWWCrew as of 2018-09-14
 
+Downloadable or linkable as below, at https://kidehen3.solid.openlinksw.com:8444/public/rww-crew-group.ttl
+
+```turtle
+@prefix                   :  <#> .
+@prefix                acl:  <http://www.w3.org/ns/auth/acl#> .
+@prefix               foaf:  <http://xmlns.com/foaf/0.1/> .
+@prefix               rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix              vcard:  <http://www.w3.org/2006/vcard/ns#> .
+
+@prefix               cmsb:  <http://ods-qa.openlinksw.com:8896/DAV/home/nobody/cmsb_handcrafted_webid_170223.ttl#> .
+@prefix            csarven:  <http://csarven.ca/#> .
+@prefix           justinwb:  <https://justin.janeirodigital.exchange/profile/card#> .
+@prefix            kidehen:  <https://kingsley.idehen.net/public_home/kidehen/profile.ttl#> .
+@prefix  kidehen-community:  <https://kidehen.solid.community/profile/card#> .
+@prefix      kidehen-solid:  <https://kidehen.solid.openlinksw.com:8444/profile/card#> .
+@prefix     kidehen2-solid:  <https://kidehen2.solid.openlinksw.com:8444/profile/card#> .
+@prefix     kidehen5-solid:  <https://kidehen5.solid.openlinksw.com:8444/profile/card#> .
+@prefix     kidehen7-solid:  <https://kidehen7.solid.openlinksw.com:8444/profile/card#> .
+@prefix             kjetil:  <https://solid.kjernsmo.net/profile/card#> .
+@prefix             melvin:  <https://melvincarvalho.com/#> .
+@prefix      melvin2-solid:  <https://melvincarvalho.solid.openlinksw.com:8444/profile/card#> .
+@prefix              ruben:  <https://ruben.verborgh.org/profile/#> .
+@prefix        ruben-solid:  <https://ruben-just-works.solid.community/profile/card#> .
+@prefix           smalinin:  <http://id.myopenlink.net/DAV/home/smalinin/YouID/Sergey_Malinin_Fb/profile.ttl#> .
+@prefix     software-agent:  <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/software-agent.ttl#> .
+@prefix            tallted:  <https://tallted.solid.openlinksw.com:8444/profile/card#> .
+@prefix              timbl:  <https://www.w3.org/People/Berners-Lee/card#> .
+@prefix          turnguard:  <https://ldp.turnguard.com/turnguard#> .
+
+<> a acl:GroupListing.
+
+<#RWWCrew>
+   a             vcard:Group ;
+   rdfs:label    "RWW Crew" ;
+   rdfs:comment  """Members of the RWW Crew. A group of folks hammering away at
+                    Solid as a collection of best practices for a decentralized
+                    Web in which Identity, Applications, and Data Storage are
+                    loosely-coupled.
+                 """ ;
+vcard:hasMember  cmsb:identity ,
+                 csarven:i ,
+                 justinwb:me ,
+                 kidehen-community:me ,
+                 kidehen:i ,
+                 kidehen-solid:me ,
+                 kidehen2-solid:me ,
+                 kidehen5-solid:me ,
+                 kidehen7-solid:me ,
+                 kjetil:me ,
+                 melvin:me ,
+                 melvin2-solid:me ,
+                 ruben:me ,
+                 ruben-solid:me ,
+                 smalinin:identity ,
+                 software-agent:i ,
+                 tallted:me ,
+                 timbl:i ,
+                 turnguard:me .
+
+## About Members ##
+
+cmsb:identity         vcard:hasNickname  "@cblakely" .
+csarven:i             vcard:hasNickname  "@csarven" .
+justinwb:me           vcard:hasNickname  "@justinwb" .  
+kidehen-community:me  vcard:hasNickname  "@kidehen-solid-community-me" .
+kidehen:i             vcard:hasNickname  "@kidehen-i" .
+kidehen-solid:me      vcard:hasNickname  "@kidehen-solid-me" .
+kidehen2-solid:me     vcard:hasNickname  "@kidehen2-solid-me" .
+kidehen5-solid:me     vcard:hasNickname  "@kidehen5-solid-me" .
+kidehen7-solid:me     vcard:hasNickname  "@kidehen7-solid-me" .
+kjetil:me             vcard:hasNickname  "@kjetil" .
+melvin:me             vcard:hasNickname  "@melvincarvalho" .
+melvin2-solid:me      vcard:hasNickname  "@melvincarvalho-solid-openlink-me" .
+ruben:me              vcard:hasNickname  "@rubenverborgh" .
+ruben-solid:me        vcard:hasNickname  "@rubenverborgh-solid" .
+smalinin:identity     vcard:hasNickname  "@smalinin" .
+software-agent:i      vcard:hasNickname  "@webid-tls-delegation-secretary" .
+tallted:me            vcard:hasNickname  "@TallTed" .
+timbl:i               vcard:hasNickname  "@timbl" .
+turnguard:me          vcard:hasNickname  "@turnguard" .
+```
 
 ## Testing 
 
