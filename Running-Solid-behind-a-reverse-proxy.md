@@ -16,6 +16,10 @@ Example of a config:
 
 https://gist.github.com/melvincarvalho/17c2675978576ed37f83c88fbc0a9327
 
+Advanced usage:
+
+https://github.com/solid/node-solid-server/wiki/Running-Solid-behind-a-reverse-proxy
+
 #### Solution 3: Apache
 
 ```    
