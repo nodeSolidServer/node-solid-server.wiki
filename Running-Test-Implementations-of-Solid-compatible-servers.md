@@ -60,7 +60,7 @@ Adding this to the basic ACL above will grant Write permissions to the RWWCrew (
                        acl:Write .
 ```
 
-### RWWCrew as of 2018-09-14
+### RWWCrew as of 2018-10-02
 
 Downloadable or linkable as below, at https://kidehen3.solid.openlinksw.com:8444/public/rww-crew-group.ttl
 
@@ -73,6 +73,7 @@ Downloadable or linkable as below, at https://kidehen3.solid.openlinksw.com:8444
 
 @prefix               cmsb:  <http://ods-qa.openlinksw.com:8896/DAV/home/nobody/cmsb_handcrafted_webid_170223.ttl#> .
 @prefix            csarven:  <http://csarven.ca/#> .
+@prefix             danbri:  <https://danbri.solid.community/profile/card#> . 
 @prefix           justinwb:  <https://justin.janeirodigital.exchange/profile/card#> .
 @prefix            kidehen:  <https://kingsley.idehen.net/public_home/kidehen/profile.ttl#> .
 @prefix  kidehen-community:  <https://kidehen.solid.community/profile/card#> .
@@ -83,9 +84,12 @@ Downloadable or linkable as below, at https://kidehen3.solid.openlinksw.com:8444
 @prefix             kjetil:  <https://solid.kjernsmo.net/profile/card#> .
 @prefix             melvin:  <https://melvincarvalho.com/#> .
 @prefix      melvin2-solid:  <https://melvincarvalho.solid.openlinksw.com:8444/profile/card#> .
+@prefix             ftrain:  <https://ftrain.solid.community/profile/card#> . 
+@prefix             ricmac:  <https://ricmac.solid.community/profile/card#> . 
 @prefix              ruben:  <https://ruben.verborgh.org/profile/#> .
 @prefix        ruben-solid:  <https://ruben-just-works.solid.community/profile/card#> .
 @prefix           smalinin:  <http://id.myopenlink.net/DAV/home/smalinin/YouID/Sergey_Malinin_Fb/profile.ttl#> .
+@prefix     smalinin-solid:  <https://smalinin.solid.openlinksw.com:8444/profile/card#> .
 @prefix     software-agent:  <https://id.myopenlink.net/DAV/home/KingsleyUyiIdehen/Public/software-agent.ttl#> .
 @prefix            tallted:  <https://tallted.solid.openlinksw.com:8444/profile/card#> .
 @prefix              timbl:  <https://www.w3.org/People/Berners-Lee/card#> .
@@ -103,6 +107,7 @@ Downloadable or linkable as below, at https://kidehen3.solid.openlinksw.com:8444
                  """ ;
 vcard:hasMember  cmsb:identity ,
                  csarven:i ,
+                 danbri:me,
                  justinwb:me ,
                  kidehen-community:me ,
                  kidehen:i ,
@@ -113,9 +118,12 @@ vcard:hasMember  cmsb:identity ,
                  kjetil:me ,
                  melvin:me ,
                  melvin2-solid:me ,
+                 ricmac:me , 
+                 ftrain:me , 
                  ruben:me ,
                  ruben-solid:me ,
                  smalinin:identity ,
+                 smalinin-solid:me ,
                  software-agent:i ,
                  tallted:me ,
                  timbl:i ,
@@ -125,6 +133,7 @@ vcard:hasMember  cmsb:identity ,
 
 cmsb:identity         vcard:hasNickname  "@cblakely" .
 csarven:i             vcard:hasNickname  "@csarven" .
+danbri:me             vcard:hasNickname  "@danbri" . 
 justinwb:me           vcard:hasNickname  "@justinwb" .  
 kidehen-community:me  vcard:hasNickname  "@kidehen-solid-community-me" .
 kidehen:i             vcard:hasNickname  "@kidehen-i" .
@@ -135,9 +144,12 @@ kidehen7-solid:me     vcard:hasNickname  "@kidehen7-solid-me" .
 kjetil:me             vcard:hasNickname  "@kjetil" .
 melvin:me             vcard:hasNickname  "@melvincarvalho" .
 melvin2-solid:me      vcard:hasNickname  "@melvincarvalho-solid-openlink-me" .
+ricmac:me             vcard:hasNickname  "@ricmac" .
+ftrain:me             vcard:hasNickname  "@ftrain" .
 ruben:me              vcard:hasNickname  "@rubenverborgh" .
 ruben-solid:me        vcard:hasNickname  "@rubenverborgh-solid" .
 smalinin:identity     vcard:hasNickname  "@smalinin" .
+smalinin-solid:me     vcard:hasNickname  "@smalinin-solid" .
 software-agent:i      vcard:hasNickname  "@webid-tls-delegation-secretary" .
 tallted:me            vcard:hasNickname  "@TallTed" .
 timbl:i               vcard:hasNickname  "@timbl" .
