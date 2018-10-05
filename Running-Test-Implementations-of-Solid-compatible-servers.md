@@ -5,9 +5,9 @@
 | https://kidehen.solid.openlinksw.com:8444/public/  | NSS 4.1.6 |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
 | https://kidehen2.solid.openlinksw.com:8444/public/  | NSS 4.1.6 |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
 | https://kidehen3.solid.openlinksw.com:8444/public/  | NSS 4.1.6  |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
-| https://melvin.solid.live/public/RWWCrew/ | NSS 4.0.14  |  @melvincarvalho  |  OIDC  |  ?  |    |    |    |    |
-| https://drive.verborgh.org/public/RWWCrewQA/ | NSS 4.0.8 | @RubenVerborgh |  OIDC  |  ?  |    |  Pass  |    |     |
-| https://ruben-just-works.solid.community/ | NSS 4.0.8 | @RubenVerborgh |  OIDC  |  ?  |    |    |     |    |
+| https://melvin.solid.live/public/RWWCrew/ | NSS 4.1.6   |  @melvincarvalho  |  OIDC  |  ?  |    |    |    |    |
+| https://drive.verborgh.org/public/RWWCrewQA/ | NSS 4.1.6  | @RubenVerborgh |  OIDC  |  ?  |    |  Pass  |    |     |
+| https://ruben-just-works.solid.community/ | NSS 4.1.6  | @RubenVerborgh |  OIDC  |  ?  |    |    |     |    |
 | https://justin.janeirodigital.exchange/RWWCrew/ | NSS 4.0.8 | @justinwb |  OIDC  |  ?  |    |    |    |    |
 | https://solid.turnguard.com:8444/public/ | NSS 4.0.5 | @turnguard_twitter |  OIDC  |  ?  |    |  ?  | https://solid.turnguard.com:8444/public/pods#pod |    |
 | https://timbl.com/timbl/Public/Test/2018/RWWCrew%20only/ | NSS | @timbl |  OIDC  |  ?  |    |    |    |    |
