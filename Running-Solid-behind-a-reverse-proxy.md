@@ -1,4 +1,4 @@
-### Need: Running Solid alongside other services on a single port
+## Need: Running Solid alongside other services on a single port
 
 If you want to run multiple services on a single port 443 of a machine, you will need a reverse proxy (such as NGINX) to route on HTTP level between different back-end services.
 
