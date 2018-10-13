@@ -31,8 +31,6 @@ https://www.haproxy.com/blog/using-haproxy-as-an-api-gateway-part-1/
     ProxyPreserveHost on
     ProxyPass / https://localhost:8444/
     ProxyPassReverse / https://localhost:8444/
-    ProxyPass /ci http://localhost:8080/ci
-    ProxyPassReverse /ci http://localhost:8080/ci
 ```
 
 see: https://github.com/linkeddata/gold/issues/88
