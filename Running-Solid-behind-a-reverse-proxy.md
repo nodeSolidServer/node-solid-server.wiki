@@ -10,7 +10,7 @@ When running Solid on a different port than the reverse proxy, we can bypass tha
 
 The drawbacks are uglier URLs (such as https://example.org:1234/), and possibly firewall problems (if only ports 80 and 443 are allowed).
 
-#### Solution 2: HAProxy
+### Solution 2: HAProxy
 
 Example of a config:
 
@@ -20,9 +20,17 @@ Advanced usage:
 
 https://www.haproxy.com/blog/using-haproxy-as-an-api-gateway-part-1/
 
-#### Solution 3: Apache
+### Solution 3: Apache
 
 ```    
+    SSLProxyEngine On
+    SSLProxyVerify none
+    SSLProxyCheckPeerCN off
+    SSLProxyCheckPeerName off
+    SSLProxyCheckPeerExpire off
+    ProxyPreserveHost on
+    ProxyPass / https://localhost:8444/
+    ProxyPassReverse / https://localhost:8444/
     ProxyPass /ci http://localhost:8080/ci
     ProxyPassReverse /ci http://localhost:8080/ci
 ```
