@@ -4,7 +4,7 @@
 | ------------- | -------|---|---------|-------------|-------------|-------------|-------------|-----|
 | https://kidehen.solid.openlinksw.com:8444/public/  | NSS 4.1.6 |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
 | https://kidehen3.solid.openlinksw.com:8444/public/  | NSS 4.1.6 |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
-| https://kidehen3.solid.openlinksw.com:8444/public/  | NSS 5.0.0-beta7  |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
+| https://kidehen3.solid.openlinksw.com:8445/public/  | NSS 5.0.0-beta7  |  @kidehen  |  OIDC  | WebID-OIDC, WebID-TLS, WebID-TLS+Delegation | |  Pass   | https://kidehen2.openlinksw.com:8444/public/rww-crew-acl.ttl  |    |
 | https://melvin.solid.live/public/RWWCrew/ | NSS 4.1.6   |  @melvincarvalho  |  OIDC  |  ?  |    |    |    |    |
 | https://drive.verborgh.org/public/RWWCrewQA/ | NSS 4.1.6  | @RubenVerborgh |  OIDC  |  ?  |    |  Pass  |    |     |
 | https://ruben-just-works.solid.community/ | NSS 4.1.6  | @RubenVerborgh |  OIDC  |  ?  |    |    |     |    |
