@@ -72,10 +72,10 @@ server {
   add_header Strict-Transport-Security "max-age=31536000; includeSubDomains";
 
   location / {
-          proxy_pass https://localhost:8443;
+    proxy_pass https://localhost:8443;
 
     gzip off;
-          proxy_redirect off;
+    proxy_redirect off;
 
     ## Some requests take more than 30 seconds.
     proxy_read_timeout      300;
